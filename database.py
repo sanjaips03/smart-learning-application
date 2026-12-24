@@ -107,9 +107,3 @@ def seed_demo_data(path):
     db.close()
 
 
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/sanjaips03/smart-learning.git
-git push -u origin main
